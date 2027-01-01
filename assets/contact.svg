@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="56" viewBox="0 0 600 56">
+  <rect width="600" height="56" fill="#0c1033" rx="10" stroke="#1f2540" stroke-width="0.8"/>
+  <circle cx="40" cy="28" r="3" fill="#00FFA3"/>
+  <text x="52" y="24" fill="#8b949e" font-family="monospace" font-size="10">hendrikfirmansyah1122@gmail.com</text>
+  <text x="52" y="40" fill="#8b949e" font-family="monospace" font-size="9">github.com/hendfirmsh  •  tryhackme.com/p/hendfirmsh</text>
+  <rect x="520" y="16" width="60" height="24" rx="4" fill="#00E5FF" opacity="0.1"/>
+  <text x="550" y="32" fill="#00E5FF" font-family="monospace" font-size="9" text-anchor="middle">LET'S CONNECT</text>
+</svg>
