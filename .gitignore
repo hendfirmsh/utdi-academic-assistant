@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Virtual environment
+.venv/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Browser automation
+.playwright-mcp/
+playwright-report/
+test-results/
+trace/
+*.zip
+data/browser-profile/
+
+# Workspace (user-generated content)
+workspace/assignments/*
+workspace/materials/*
+workspace/submissions/*
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Runtime cache & logs
+cache/
+logs/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
