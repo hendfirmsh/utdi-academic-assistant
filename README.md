@@ -1,1 +1,0 @@
-# utdi-academic-assistant
